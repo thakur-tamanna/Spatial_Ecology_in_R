@@ -1,6 +1,8 @@
 # code to perform scatterplots between layers
 
 # Packages
+install.packages("SpatialPack")
+library(SpatialPack)
 library(terra)
 library(imageRy)
 
