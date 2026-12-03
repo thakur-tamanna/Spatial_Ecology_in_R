@@ -11,7 +11,7 @@ library(viridis)
 # Set working directory to export the final product
 
 setwd("/Users/tamanna")
-
+getwd()
 # Importing data
 # Way 1: prof's way 
 im.list()
@@ -103,10 +103,11 @@ ggplot(rn, aes(x=x, y=y)) +
 
 # Export the plot
 jpeg("hexagons.jpg")
-ggplot(rn, aes(x=x, y=y)) +
-  geom_hex() +
-  coord_fixed() +
-  scale_fill_viridis(option="mako", direction= -1)
+print(
+  ggplot(rn, aes(x=x, y=y)) +
+    geom_hex() +
+    coord_fixed() +
+    scale_fill_viridis(option="mako", direction= -1)
+)
 dev.off()
-
                     
